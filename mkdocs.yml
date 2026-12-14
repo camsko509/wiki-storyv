@@ -1,0 +1,81 @@
+site_name: Wiki Story V
+site_description: Le wiki officiel du serveur RP Story V (FiveM) – règlement, guides et lore.
+site_url: https://camsko509.github.io/wiki-storyv/
+repo_url: https://github.com/camsko509/wiki-storyv
+edit_uri: edit/main/docs/
+copyright: Story V · discord.gg/storyv
+
+theme:
+  name: material
+  language: fr
+  logo: assets/logo.png
+  favicon: assets/favicon.png
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    edit: material/pencil
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+
+extra_css:
+  - stylesheets/storyv.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/storyv
+      name: Discord Story V
+
+plugins:
+  - search:
+      lang: fr
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.keys
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - toc:
+      permalink: true
+
+nav:
+  - Accueil: index.md
+  - Actualités: actualites/index.md
+  - Guides:
+      - guides/index.md
+      - Installer FiveM: guides/installer-fivem.md
+      - Relier Discord et FiveM: guides/relier-discord.md
+      - Vider le cache FiveM: guides/vider-cache.md
+      - Premiers pas en ville: guides/premiers-pas.md
+      - Les bases du RP: guides/bases-rp.md
+      - Tickets et staff: guides/tickets.md
+  - Wiki:
+      - wiki/index.md
+      - Règlement:
+          - wiki/reglement/index.md
+          - Règles générales: wiki/reglement/general.md
+          - Règles RP: wiki/reglement/rp.md
+          - Règlement Discord: wiki/reglement/discord.md
+          - Illégal: wiki/reglement/illegal.md
+          - Sanctions: wiki/reglement/sanctions.md
+      - Légal: wiki/legal.md
+      - Illégal: wiki/illegal.md
+      - Services publics: wiki/services-publics.md
+  - Recrutements: recrutements.md
+  - FAQ: faq.md
