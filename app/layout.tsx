@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: { type: 'website', siteName: 'Story V', images: [withBase('/images/hero.jpg')] },
 };
 
-export const viewport: Viewport = { themeColor: '#0c1e14' };
+export const viewport: Viewport = { themeColor: '#0a0c0b' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

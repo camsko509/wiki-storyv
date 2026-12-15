@@ -1,24 +1,25 @@
 /* Story V : vert logo #73C278, vert profond #3E8448, vert Los Santos #4C9A74, sombre #0C1E14 */
 :root {
-  --bg: #f4f7f4;
-  --card: #ffffff;
-  --ink: #0b1a12;
-  --ink-2: #33443a;
-  --muted: #5d6e64;
-  --line: #e1e8e3;
-  --dark: #0c1e14;
-  --dark-2: #132a1d;
-  --dark-line: #22402e;
+  color-scheme: dark;
+  --bg: #0a0c0b;
+  --card: #121614;
+  --ink: #eef4ef;
+  --ink-2: #c4d1c7;
+  --muted: #8c9c91;
+  --line: #222a25;
+  --dark: #0f1d15;
+  --dark-2: #142619;
+  --dark-line: #24402d;
   --on-dark: #e9f2ec;
   --on-dark-muted: #9fb7a7;
   --green: #73c278;
-  --green-strong: #3e8448;
-  --green-ink: #2d7a3a;
-  --green-soft: #e6f3e7;
+  --green-strong: #4c9a74;
+  --green-ink: #86d08b;
+  --green-soft: rgb(115 194 120 / 0.12);
   --radius: 18px;
   --radius-sm: 12px;
-  --shadow: 0 1px 2px rgb(11 26 18 / 0.04), 0 8px 24px rgb(11 26 18 / 0.06);
-  --shadow-lg: 0 24px 60px rgb(11 26 18 / 0.18);
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.35);
+  --shadow-lg: 0 24px 60px rgb(0 0 0 / 0.5);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --sans: var(--font-sans), system-ui, -apple-system, 'Segoe UI', sans-serif;
   --serif: var(--font-serif), Georgia, 'Times New Roman', serif;
@@ -185,9 +186,9 @@ button {
 }
 
 .btn--card {
-  background: #fff;
+  background: var(--card);
   color: var(--ink);
-  border-color: rgb(11 26 18 / 0.08);
+  border-color: var(--line);
   margin-top: 8px;
 }
 
@@ -1362,7 +1363,7 @@ a:hover .link-arrow span,
 }
 
 .list-row:hover {
-  background: #fafcfa;
+  background: rgb(115 194 120 / 0.05);
 }
 
 .list-row__title {
@@ -1603,7 +1604,7 @@ a:hover .link-arrow span,
 .prose a {
   color: var(--green-ink);
   text-decoration: underline;
-  text-decoration-color: rgb(45 122 58 / 0.35);
+  text-decoration-color: rgb(115 194 120 / 0.4);
   text-underline-offset: 3px;
   transition: text-decoration-color 0.2s;
 }
