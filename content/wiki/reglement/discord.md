@@ -1,26 +1,33 @@
 ---
-title: Règlement Discord
-description: Pseudo, salons, pub et respect sur le Discord Story V.
+title: Discord et streams
+description: "Salons, vocaux, pub et règles pour les streamers et créateurs de contenu."
 category: Règlement
-order: 3
+order: 8
 starter: 3
+image: regle-discord.jpg
 essentiel:
-  - Pseudo Discord identique ou proche de ton nom en jeu.
-  - Pas de spam, pas de pub, pas de contenu choquant.
-  - Les décisions du staff se discutent en ticket, pas en public.
+  - Sur Discord, les mêmes sanctions qu'en jeu s'appliquent.
+  - Pas de pub, de spam ni de contenu choquant.
+  - Regarder un live pour retrouver quelqu'un en jeu (stream-snipe) est interdit.
 ---
 
-## Les règles
+## Salons écrits
 
-- Pseudo Discord identique ou proche de ton nom en jeu.
-- Pas de spam, de mentions abusives ni de flood.
-- Pas de contenu choquant, NSFW ou illégal.
-- Pas de pub, en salon comme en message privé aux membres.
+- Respect et courtoisie : pas d'insultes, de provocations ni de règlements de compte publics.
+- Contenu haineux, NSFW ou diffamatoire : ban définitif du Discord et du serveur.
+- Chaque chose à sa place : les questions dans ❓│questions, les suggestions dans le salon prévu.
+- Pas de spam, de flood ni de mentions abusives (@everyone, pings répétés du staff).
+- Pas de pub pour d'autres serveurs, ni en salon ni en message privé aux membres.
 
-## Salons RP
+## Salons vocaux
 
-Les salons RP (annonces de personnages, Weazel News…) restent RP. Les discussions HRP vont dans les salons prévus.
+- Pas de soundboard ni de bruit volontaire dans les salons publics.
+- Dans les salons d'attente (support, tickets), on patiente sans relancer le staff en privé.
+- Enregistrer quelqu'un à son insu pour lui nuire est interdit.
 
-## Le staff
+## Streamers et créateurs
 
-Les décisions du staff se discutent en ticket dans 🎫│ticket, jamais en public.
+- Streamer sur Twitch, Kick, YouTube ou TikTok est bienvenu.
+- **Stream-snipe interdit** : regarder le live d'un joueur pour connaître sa position ou ses plans est du metagaming.
+- Un streamer peut mettre un délai sur son live pour se protéger.
+- Pas de contenu qui ridiculise ou harcèle un autre joueur.

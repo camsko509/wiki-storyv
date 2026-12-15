@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import Link from 'next/link';
 import type { Doc } from '@/lib/content';
 import { formatDate } from '@/lib/content';
@@ -5,7 +6,7 @@ import { SITE, withBase } from '@/lib/site';
 import { Breadcrumb } from './Blocks';
 import { Reveal } from './motion';
 import { SideSearch, Toc } from './wiki/Toc';
-import { Visual } from './Visual';
+import { Banner } from './Banner';
 
 type Props = {
   doc: Doc;
@@ -13,9 +14,10 @@ type Props = {
   kicker: string;
   source: string;
   related?: Doc[];
+  extra?: ReactNode;
 };
 
-export const Article = ({ doc, crumbs, kicker, source, related = [] }: Props) => (
+export const Article = ({ doc, crumbs, kicker, source, related = [], extra }: Props) => (
   <div className="wrap article">
     <Breadcrumb items={crumbs} />
     <Reveal className="article__head">
@@ -30,7 +32,7 @@ export const Article = ({ doc, crumbs, kicker, source, related = [] }: Props) =>
       <article className="article__body">
         {doc.image && (
           <Reveal className="article__cover">
-            <Visual name={doc.image} alt="" priority />
+            <Banner image={doc.image} label={doc.card} kicker={kicker} />
           </Reveal>
         )}
         {doc.essentiel.length > 0 && (
@@ -44,6 +46,7 @@ export const Article = ({ doc, crumbs, kicker, source, related = [] }: Props) =>
           </Reveal>
         )}
         {doc.intro && <div className="prose" dangerouslySetInnerHTML={{ __html: doc.intro }} />}
+        {extra}
         {doc.sections.map((section, i) => (
           <Reveal key={section.id} className="article__section">
             <section id={section.id} aria-labelledby={`${section.id}-t`}>

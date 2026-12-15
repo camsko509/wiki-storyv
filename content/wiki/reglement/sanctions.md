@@ -1,23 +1,34 @@
 ---
-title: Sanctions
-description: Ce que tu risques selon la gravité, et comment contester.
+title: Sanctions et recours
+description: "L'échelle des sanctions, du rappel au ban définitif, et comment contester."
 category: Règlement
-order: 5
+order: 9
+image: regle-sanctions.jpg
 essentiel:
-  - Les sanctions vont de l'avertissement au ban définitif.
-  - La récidive alourdit toujours la sanction.
-  - Une sanction se conteste en ticket, jamais en public.
+  - Les sanctions vont du simple rappel au ban définitif.
+  - 3 avertissements actifs entraînent un ban.
+  - Une sanction se conteste en ticket, avec une preuve vidéo, jamais en public.
 ---
 
-## Le barème
+## L'échelle
 
-| Niveau | Exemples | Sanction |
+| Niveau | Quand | Ce que tu risques |
 |---|---|---|
-| Léger | HRP en jeu, petit écart de règle | Avertissement |
-| Moyen | Freekill, metagaming, déco-RP | Ban de 1 à 7 jours |
-| Grave | Récidive, insultes graves, VDM répété | Ban de 7 à 30 jours |
-| Très grave | Triche, discrimination, menaces IRL | Ban définitif |
+| **Rappel** | Petite erreur de bonne foi, souvent d'un nouveau joueur. | Une explication avec le staff. |
+| **Avertissement** | Règle ignorée volontairement, sans grosse conséquence. | Un avertissement inscrit à ton dossier. |
+| **Ban temporaire** | Freekill, metagaming, déco-RP, manque de respect, récidive. | De 24 heures à 30 jours. |
+| **Ban définitif** | Triche, propos haineux, bug exploité, double compte. | Exclusion du serveur et du Discord. |
+
+**3 avertissements actifs** entraînent automatiquement un ban temporaire ou définitif, selon ton historique.
+
+## Comment le staff décide
+
+Chaque sanction s'appuie sur des faits : logs du serveur, vidéos, témoignages. La récidive alourdit toujours la sanction.
 
 ## Contester une sanction
 
-Ouvre un ticket dans 🎫│ticket avec ton ID, la date et ta version des faits. Une sanction n'est jamais discutée en public.
+1. Ouvre un ticket **Contester une sanction** dans 🎫│ticket.
+2. Donne ton ID, la date et ta version des faits.
+3. Joins une **preuve vidéo** (Medal, OBS, ShadowPlay…). Une capture d'écran seule ne suffit pas.
+
+Une sanction ne se discute jamais en public ni en message privé à un membre du staff.

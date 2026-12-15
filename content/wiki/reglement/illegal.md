@@ -1,31 +1,36 @@
 ---
-title: Règlement de l'illégal
-description: "Braquages, prises d'otage et gangs : les règles pour que tout le monde s'amuse."
+title: Règlement illégal
+description: "Groupes, effectifs, tenue et armes : les règles de base de l'illégal sur Story V."
 category: Règlement
-order: 4
+order: 5
+image: regle-illegal.jpg
 essentiel:
-  - Chaque braquage demande un nombre minimum de policiers en ville.
-  - Pas de braquage dans l'heure qui précède un redémarrage.
-  - Les gangs officiels sont validés par le staff, sur dossier.
+  - Tout groupe officiel est validé par le staff, sur dossier.
+  - 8 personnes maximum par groupe sur une scène armée.
+  - Deux armes maximum sur soi, trois chargeurs par arme.
+  - L'illégal sert à créer du jeu pour tout le monde, police comprise.
 ---
 
-## Braquages
+## L'esprit
 
-| Cible | Policiers en ville minimum | Braqueurs max |
-|---|---|---|
-| Supérette | 2 | 3 |
-| Bijouterie | 4 | 5 |
-| Banque | 6 | 6 |
+L'illégal sur Story V sert à créer de la tension et de belles scènes pour tout le monde : criminels, civils et forces de l'ordre. On ne joue pas pour « gagner », on joue pour l'histoire.
 
-- Un braquage se prépare et doit apporter du jeu à tout le monde, policiers compris.
-- Pas de braquage dans l'heure qui précède un redémarrage.
+## Groupes et effectifs
 
-## Prises d'otage
+- Tout gang, organisation ou mafia doit être **validé par le staff** (dossier en ticket) avant de revendiquer un statut ou un territoire.
+- **8 personnes maximum** par groupe sur une même scène armée.
+- Pas d'alliance de circonstance pour dépasser cette limite pendant une fusillade.
+- Un groupe officiel porte ses couleurs ou signes distinctifs lors de ses actions.
 
-- Un otage ne peut pas être un complice.
-- On ne prend pas un policier en otage sans une vraie scène RP autour.
+## Tenue
 
-## Gangs et organisations
+- Une tenue cohérente avec ton personnage ou ton groupe.
+- Pas de gilet pare-balles « décoratif » : si tu le portes, il compte.
+- Être masqué en ville sans raison t'expose à un contrôle de police. Les abus sont sanctionnés.
 
-- Les gangs officiels sont validés par le staff (dossier en ticket).
-- Les guerres de gang se déclarent auprès du staff avant d'éclater.
+## Armes
+
+- **Deux armes maximum** sur soi : une arme lourde ou automatique et une arme de poing.
+- **Trois chargeurs maximum** par arme.
+- Armes blanches courantes (batte, couteau, clé, pied de biche…) : tolérées tant qu'elles ne servent pas.
+- Machette, hache, matraque et armes de guerre : saisissables même sans usage.
