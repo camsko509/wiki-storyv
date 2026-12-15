@@ -55,6 +55,10 @@ const marked = new Marked({
       const extra = internal ? '' : ' target="_blank" rel="noreferrer"';
       return `<a href="${url}"${extra}>${text}</a>`;
     },
+    image({ href, text }) {
+      const src = href.startsWith('/') ? `${BASE_PATH}${href}` : href;
+      return `<img src="${src}" alt="${text}" loading="lazy" decoding="async">`;
+    },
     table(token) {
       const head = token.header.map((cell) => `<th scope="col">${this.parser.parseInline(cell.tokens)}</th>`).join('');
       const rows = token.rows

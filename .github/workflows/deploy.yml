@@ -28,3 +28,16 @@ jobs:
           publish_dir: ./out
           publish_branch: gh-pages
           force_orphan: true
+      # Version pour le VPS (wiki.storyv.fr, à la racine du domaine, avec l'Espace staff branché)
+      - run: rm -rf out && npm run build
+        env:
+          NEXT_TELEMETRY_DISABLED: 1
+          NEXT_PUBLIC_BASE_PATH: ''
+          NEXT_PUBLIC_SITE_URL: https://wiki.storyv.fr
+          NEXT_PUBLIC_STAFF_API: https://wiki.storyv.fr/api
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./out
+          publish_branch: site-vps
+          force_orphan: true

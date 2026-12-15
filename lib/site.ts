@@ -3,7 +3,7 @@ export const SITE = {
   title: 'Story V | Serveur GTA RP français sur FiveM',
   description:
     "Story V est un serveur GTA RP français sur FiveM. Wiki officiel : règlement, guides pour débuter, légal, illégal et services publics.",
-  url: 'https://camsko509.github.io/wiki-storyv',
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://camsko509.github.io/wiki-storyv',
   discord: 'https://discord.gg/storyv',
   fivem: 'https://fivem.net',
   /** Date d'ouverture au format ISO (ex. '2027-01-10T20:00:00+01:00'), ou null si elle n'est pas encore annoncée. */
@@ -30,3 +30,9 @@ export const FAQ = [
   { q: "Comment rejoindre l'équipe ?", a: "Le staff recrute : toutes les infos sont sur la page Recrutements." },
   { q: "J'ai perdu des objets à cause d'un bug, je fais quoi ?", a: "Ouvre un ticket Remboursement sur le Discord avec une preuve vidéo." },
 ];
+
+/**
+ * Adresse de l'API de l'Espace staff (serveur Node sur le VPS, voir staff-api/), sans / final.
+ * Ex. 'https://wiki.storyv.fr/api'. Vide = Espace staff pas encore branché.
+ */
+export const STAFF_API = (process.env.NEXT_PUBLIC_STAFF_API ?? '').replace(/\/$/, '');

@@ -3,6 +3,7 @@ import { Geist, Instrument_Serif } from 'next/font/google';
 import { MotionProvider } from '@/components/MotionProvider';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
+import { HideOnStaff } from '@/components/HideOnStaff';
 import { SITE, withBase } from '@/lib/site';
 import './globals.css';
 
@@ -21,15 +22,19 @@ export const viewport: Viewport = { themeColor: '#0a0c0b' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" className={`${geist.variable} ${serif.variable}`}>
+    <html lang="fr" className={`${geist.variable} ${serif.variable}`} style={{ '--grain': `url(${withBase('/images/grain.png')})` } as React.CSSProperties}>
       <body>
         <a className="skip" href="#contenu">
           Aller au contenu
         </a>
         <MotionProvider>
-          <Header />
+          <HideOnStaff>
+            <Header />
+          </HideOnStaff>
           <main id="contenu">{children}</main>
-          <Footer />
+          <HideOnStaff>
+            <Footer />
+          </HideOnStaff>
         </MotionProvider>
       </body>
     </html>
