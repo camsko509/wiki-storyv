@@ -27,6 +27,6 @@ export const FAQ = [
   { q: 'Faut-il passer une whitelist ?', a: "Non. Rejoins le Discord, accepte le règlement et relie ton compte Discord à FiveM : c'est tout." },
   { q: 'Quand ouvre le serveur ?', a: "La date est annoncée sur le Discord. Rejoins-le pour être prévenu en premier." },
   { q: 'Comment créer un groupe illégal ?', a: "Sur dossier, en ticket sur le Discord : histoire, 4 membres minimum, territoire visé. Tout le monde part de zéro." },
-  { q: "Comment rejoindre l'équipe ?", a: "Regarde la page Recrutements : les postes ouverts et la marche à suivre y sont." },
+  { q: "Comment rejoindre l'équipe ?", a: "Le staff recrute : toutes les infos sont sur la page Recrutements." },
   { q: "J'ai perdu des objets à cause d'un bug, je fais quoi ?", a: "Ouvre un ticket Remboursement sur le Discord avec une preuve vidéo." },
 ];

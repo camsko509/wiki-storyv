@@ -3,14 +3,10 @@ import { Accent, FinalCta, SectionHead } from '@/components/Blocks';
 import { LiftCard, Reveal, Stagger } from '@/components/motion';
 import { SITE } from '@/lib/site';
 
-export const metadata: Metadata = { title: 'Recrutements', description: 'Staff, police, EMS, Weazel News : les postes ouverts sur Story V et comment postuler.' };
+export const metadata: Metadata = { title: 'Recrutements', description: 'Le staff Story V recrute : qui on cherche et comment postuler.' };
 
 const JOBS = [
-  { icon: '🛡️', title: 'Modération en jeu', text: 'Suivre les scènes, répondre aux /report et faire respecter le règlement en ville.', state: 'Ouvert' },
-  { icon: '💬', title: 'Modération Discord', text: 'Gérer les tickets, accueillir les nouveaux et garder le Discord propre.', state: 'Ouvert' },
-  { icon: '🚓', title: 'Police (LSPD)', text: 'Patrouilles, enquêtes et procédures. Formation assurée à l’entrée.', state: 'Bientôt' },
-  { icon: '🚑', title: 'EMS', text: 'Soigner, réanimer et transporter les blessés de Los Santos.', state: 'Bientôt' },
-  { icon: '📰', title: 'Weazel News', text: 'Reportages, interviews et annonces : informer toute la ville.', state: 'Bientôt' },
+  { icon: '🛡️', title: 'Staff Story V', text: 'Rejoindre l’équipe qui fait vivre le serveur : accueil des joueurs, suivi des tickets et respect du règlement.', state: 'Ouvert' },
 ];
 
 export default function RecruitPage() {
@@ -26,7 +22,7 @@ export default function RecruitPage() {
                 Story V <Accent>recrute.</Accent>
               </>
             }
-            text="Tu veux t’investir dans la ville ? Voici les postes et la marche à suivre."
+            text="Tu veux t’investir dans la ville ? Le staff recrute : voici la marche à suivre."
           />
           <Stagger className="jobs">
             {JOBS.map((job) => (
@@ -46,7 +42,7 @@ export default function RecruitPage() {
             </h2>
             <ol>
               <li>Rejoins le Discord et lis le règlement en entier.</li>
-              <li>Va dans <b>📝│candidatures</b> et choisis le poste.</li>
+              <li>Va dans <b>📝│candidatures</b> et remplis la candidature staff.</li>
               <li>Réponds aux questions : on cherche des personnes actives, matures et qui connaissent le RP.</li>
             </ol>
             <a className="btn btn--accent" href={SITE.discord} target="_blank" rel="noreferrer">

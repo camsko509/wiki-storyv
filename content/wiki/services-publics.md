@@ -6,7 +6,7 @@ order: 1
 essentiel:
   - Police et EMS recrutent sur candidature, puis formation.
   - Le gouvernement fonctionne par postes nommés ou élus en RP.
-  - Les recrutements ouverts sont sur la page Recrutements.
+  - Les candidatures ouvertes sont annoncées sur le Discord.
 ---
 
 ## Les services
@@ -20,4 +20,4 @@ essentiel:
 
 ## Recrutements
 
-Les candidatures ouvertes sont annoncées sur la page [Recrutements](/recrutements/).
+Les candidatures pour ces services sont annoncées sur le Discord. La page [Recrutements](/recrutements/) concerne le staff du serveur.
