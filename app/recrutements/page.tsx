@@ -6,7 +6,7 @@ import { SITE } from '@/lib/site';
 export const metadata: Metadata = { title: 'Recrutements', description: 'Le staff Story V recrute : qui on cherche et comment postuler.' };
 
 const JOBS = [
-  { icon: '🛡️', title: 'Staff Story V', text: 'Rejoindre l’équipe qui fait vivre le serveur : accueil des joueurs, suivi des tickets et respect du règlement.', state: 'Ouvert' },
+  { icon: 'SV', title: 'Staff Story V', text: 'Rejoindre l’équipe qui fait vivre le serveur : accueil des joueurs, suivi des tickets et respect du règlement.', state: 'Ouvert' },
 ];
 
 export default function RecruitPage() {

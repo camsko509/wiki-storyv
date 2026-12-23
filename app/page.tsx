@@ -18,7 +18,7 @@ export default function Home() {
   const cards: CityCard[] = [
     {
       tone: 'green',
-      icon: '💼',
+      icon: 'L',
       label: 'Légal',
       title: ['Monte ton business.', 'Fais tourner la ville.'],
       text: 'Entreprises, immobilier, transport, commerce : un vrai métier, des clients, des concurrents et une économie qui récompense le travail.',
@@ -28,7 +28,7 @@ export default function Home() {
     },
     {
       tone: 'dark',
-      icon: '🕶️',
+      icon: 'I',
       label: 'Illégal',
       title: ['Construis ton réseau.', 'Reste discret.'],
       text: 'Les groupes se créent sur dossier, partent de zéro et se font un nom par le RP. Pas de starter, pas de raccourci.',
@@ -38,7 +38,7 @@ export default function Home() {
     },
     {
       tone: 'light',
-      icon: '🛡️',
+      icon: 'S',
       label: 'Services publics',
       title: ['Protège, soigne,', 'gouverne.'],
       text: 'Police, EMS, gouvernement et Weazel News tiennent la ville debout. Des carrières encadrées, avec des procédures et des responsabilités.',

@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { searchEntries, snippet, type SearchEntry } from '@/lib/search';
 import { EASE } from '../motion';
 
-const ICONS: Record<string, string> = { Règlement: '📜', 'Services publics': '🛡️', Légal: '💼', Illégal: '🕶️' };
+const ICONS: Record<string, string> = { Règlement: 'R', 'Services publics': 'S', Légal: 'L', Illégal: 'I' };
 const FREQUENT = ['Braquage', 'Otage', 'Sanction', 'Ticket', 'Permis', 'Gang'];
 
 type Props = { entries: SearchEntry[]; categories: string[]; starters: SearchEntry[] };
@@ -147,7 +147,7 @@ export const WikiHub = ({ entries, categories, starters }: Props) => {
                 return (
                   <motion.section key={cat} layout className="wgroup" initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.1 }} transition={{ duration: 0.6, ease: EASE }}>
                     <h2 className="wgroup__title">
-                      <span className="wgroup__icon" aria-hidden="true">{ICONS[cat] ?? '📄'}</span>
+                      <span className="wgroup__icon" aria-hidden="true">{ICONS[cat] ?? cat.charAt(0)}</span>
                       {cat} <small>{plural(group.length)}</small>
                     </h2>
                     <ul className="list-card">

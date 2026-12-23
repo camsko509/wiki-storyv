@@ -275,7 +275,7 @@ const PageList = ({ user, pages, error, loadingPath, onOpen, onCreate, onRetry }
                   <button type="button" className="staff-row" onClick={() => onOpen(p.path)} disabled={loadingPath !== null || !p.editable}>
                     <b>{p.title || p.path}</b>
                     <small>{p.editable ? pageHref(p.path) : 'Pas modifiable avec ton grade'}</small>
-                    <span aria-hidden="true">{p.editable ? (loadingPath === p.path ? '…' : '→') : '🔒'}</span>
+                    <span aria-hidden="true">{p.editable ? (loadingPath === p.path ? '…' : '→') : '—'}</span>
                   </button>
                 </li>
               ))}

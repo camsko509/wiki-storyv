@@ -1,28 +1,30 @@
 /* Story V : vert logo #73C278, vert profond #3E8448, vert Los Santos #4C9A74, sombre #0C1E14 */
 :root {
   color-scheme: dark;
-  --bg: #0a0c0b;
-  --card: #121614;
-  --ink: #eef4ef;
-  --ink-2: #c4d1c7;
-  --muted: #8c9c91;
-  --line: #222a25;
-  --dark: #0f1d15;
-  --dark-2: #142619;
-  --dark-line: #24402d;
+  --bg: #06100a;
+  --card: #0c1a12;
+  --ink: #eef5ef;
+  --ink-2: #c2d3c6;
+  --muted: #84a08c;
+  --line: #19301f;
+  --dark: #0c1e14;
+  --dark-2: #11281a;
+  --dark-line: #1f3d29;
   --on-dark: #e9f2ec;
   --on-dark-muted: #9fb7a7;
   --green: #73c278;
   --green-strong: #4c9a74;
-  --green-ink: #86d08b;
+  --green-ink: #8fd694;
   --green-soft: rgb(115 194 120 / 0.12);
-  --radius: 18px;
-  --radius-sm: 12px;
+  --liseré: 3px solid var(--green);
+  --radius: 14px;
+  --radius-sm: 10px;
   --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.35);
   --shadow-lg: 0 24px 60px rgb(0 0 0 / 0.5);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --sans: var(--font-sans), system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --serif: var(--font-serif), Georgia, 'Times New Roman', serif;
+  --serif: var(--sans);
+  --mono: var(--font-mono), ui-monospace, 'SFMono-Regular', Consolas, monospace;
 }
 
 *,
@@ -2221,7 +2223,7 @@ a:hover .link-arrow span,
 .tb { min-width: 36px; min-height: 36px; padding: 6px 10px; border: 0; border-radius: 10px; background: none; color: var(--ink-2); font: inherit; font-size: 0.9rem; cursor: pointer; }
 .tb:hover, .tb:focus-visible { background: rgb(115 194 120 / 0.12); color: var(--ink); outline: none; }
 .tb--b { font-weight: 800; }
-.tb--i { font-style: italic; font-family: var(--serif); font-size: 1.05rem; }
+.tb--i { font-style: italic; }
 .staff-editor { min-height: 60vh; padding: 8px 2px 40px; outline: none; caret-color: var(--green); }
 .staff-editor h2 { font-size: 1.7rem; margin: 34px 0 12px; letter-spacing: -0.02em; }
 .staff-editor:focus-visible { box-shadow: inset 0 0 0 0 transparent; }
@@ -2270,3 +2272,102 @@ a:hover .link-arrow span,
 .staff-grade { padding: 3px 8px; border-radius: 999px; background: var(--green-soft); color: var(--green-ink); font-size: 0.75rem; font-weight: 600; }
 .staff-row:disabled { cursor: default; opacity: 0.6; }
 .staff-row:disabled:hover { background: none; }
+
+
+/* =====================================================================
+   DA Story V v2 : liseré vert vif, bandeau skyline, en-têtes « STORY V · … », zéro emoji
+   ===================================================================== */
+body { background: var(--bg); }
+
+/* En-têtes « STORY V · CATÉGORIE » */
+.kicker {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--green);
+  gap: 0;
+}
+.kicker::before {
+  content: 'STORY V\00a0\00a0·\00a0\00a0';
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  color: var(--muted);
+}
+
+/* Mots mis en avant : plus d'italique, du vert plein avec un trait */
+.serif-accent {
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 700;
+  color: var(--green);
+  background: linear-gradient(var(--green), var(--green)) left 92% / 100% 0.08em no-repeat;
+  padding-bottom: 0.04em;
+}
+.hero .serif-accent, .final .serif-accent { color: var(--green); }
+.starter__card .serif-accent, .article .serif-accent { background: none; font-family: var(--mono); font-weight: 500; letter-spacing: 0.05em; }
+
+/* Titres plus affirmés */
+h1, h2, .hero__title, .article__title, .sec-head h2 { letter-spacing: -0.035em; }
+.hero__title, .article__title { font-weight: 700; }
+
+/* Liseré vert sur les blocs, comme les embeds du bot */
+.essentiel, .side-card, .related__card, .starter__card, .job, .faq__item, .list-row, .post-card,
+.wgroup__list, .staff-card, .staff-login__card, .banner-link, .city-card, .join__panel {
+  border-left: var(--liseré);
+}
+.list-row { border-left-color: transparent; transition: border-color 0.2s; }
+.list-row:hover { border-left-color: var(--green); }
+.essentiel { background: linear-gradient(90deg, rgb(115 194 120 / 0.08), transparent 60%), var(--card); }
+
+/* Bandeau skyline */
+.skyline {
+  height: 64px;
+  background: var(--skyline) center bottom / auto 100% repeat-x;
+  opacity: 0.9;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 45%);
+  mask-image: linear-gradient(180deg, transparent, #000 45%);
+}
+.footer { position: relative; padding-top: 0; border-top: 0; }
+.footer > .skyline { margin-bottom: 52px; border-bottom: 2px solid var(--green); }
+.skyline--hero { position: absolute; left: 0; right: 0; bottom: 0; height: 96px; opacity: 0.55; pointer-events: none; }
+.hero { position: relative; }
+
+/* Séparateurs « ▬ » verts */
+.prose hr {
+  height: 3px;
+  border: 0;
+  width: 72px;
+  border-radius: 2px;
+  background: var(--green);
+  margin: 32px 0;
+}
+.sec-head::after { content: none; }
+
+/* Monogrammes à la place des emojis */
+.wgroup__icon, .chip__icon, .job__icon {
+  font-family: var(--mono);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--green);
+  background: rgb(115 194 120 / 0.1) !important;
+  border: 1px solid rgb(115 194 120 / 0.35);
+}
+.city-card--light .chip__icon { color: var(--dark); background: rgb(12 30 20 / 0.12) !important; border-color: rgb(12 30 20 / 0.3); }
+.hero__dot { display: inline-block; width: 7px; height: 7px; border-radius: 2px; background: var(--green); margin-right: 4px; vertical-align: 1px; }
+
+/* En-tête et boutons */
+.header { border-bottom: 2px solid var(--green); }
+.btn--accent { border-radius: 10px; font-weight: 600; letter-spacing: 0.01em; }
+.banner__label { font-weight: 800; letter-spacing: 0.01em; }
+.banner__kicker { font-family: var(--mono); font-weight: 500; letter-spacing: 0.2em; }
+.banner__kicker::before { width: 3px; height: 14px; }
+.footer__title { font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.16em; font-size: 11.5px; color: var(--green); }
+.footer__bottom span:first-child { font-family: var(--mono); letter-spacing: 0.12em; font-size: 12px; }
+.staff-bar { border-bottom: 2px solid var(--green); }
+.manifesto .serif-accent { background: none; }
+.city-card--green .chip__icon, .city-card--vert .chip__icon { color: var(--dark); background: rgb(12 30 20 / 0.12) !important; border-color: rgb(12 30 20 / 0.35); }

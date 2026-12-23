@@ -9,6 +9,7 @@ const COLUMNS = [
 
 export const Footer = () => (
   <footer className="footer">
+    <div className="skyline" aria-hidden="true" />
     <div className="wrap footer__grid">
       <div className="footer__brand">
         <Link href="/" className="brand brand--footer" aria-label="Story V, accueil">
@@ -29,7 +30,7 @@ export const Footer = () => (
       </div>
       {COLUMNS.map((column) => (
         <div key={column.title} className="footer__col">
-          <p className="footer__title">({column.title})</p>
+          <p className="footer__title">{column.title}</p>
           <ul>
             {column.links.map(([href, label]) => (
               <li key={href}>
@@ -41,7 +42,7 @@ export const Footer = () => (
       ))}
     </div>
     <div className="wrap footer__bottom">
-      <span>© 2026 Story V. Tous droits réservés.</span>
+      <span>STORY V · discord.gg/storyv · © 2026</span>
       <span>Non affilié à Rockstar Games ni à Take-Two Interactive.</span>
     </div>
   </footer>

@@ -23,9 +23,9 @@ const Words = ({ text, accent = false }: { text: string; accent?: boolean }) => 
 );
 
 const TAGS = [
-  { icon: '🛡️', label: 'Accès gratuit' },
-  { icon: '📈', label: 'Économie équilibrée' },
-  { icon: '👥', label: 'Staff à l’écoute' },
+  { label: 'Accès gratuit' },
+  { label: 'Économie équilibrée' },
+  { label: 'Staff à l’écoute' },
 ];
 
 export const Hero = ({ visual, band }: { visual: ReactNode; band: ReactNode }) => {
@@ -37,6 +37,7 @@ export const Hero = ({ visual, band }: { visual: ReactNode; band: ReactNode }) =
   return (
     <section className="hero">
       <div className="hero__glow" aria-hidden="true" />
+      <div className="skyline skyline--hero" aria-hidden="true" />
       <div className="wrap hero__inner">
         <motion.h1 className="hero__title" variants={line} initial="hidden" animate="show">
           <span className="hero__line">
@@ -52,7 +53,7 @@ export const Hero = ({ visual, band }: { visual: ReactNode; band: ReactNode }) =
         <motion.ul className="hero__tags" initial="hidden" animate="show" variants={{ hidden: {}, show: { transition: { staggerChildren: 0.08, delayChildren: 0.85 } } }}>
           {TAGS.map((tag) => (
             <motion.li key={tag.label} variants={{ hidden: { opacity: 0, y: 10 }, show: { opacity: 1, y: 0 } }}>
-              <span aria-hidden="true">{tag.icon}</span> {tag.label}
+              <span className="hero__dot" aria-hidden="true" /> {tag.label}
             </motion.li>
           ))}
         </motion.ul>

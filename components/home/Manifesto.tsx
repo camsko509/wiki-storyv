@@ -33,7 +33,7 @@ export const Manifesto = () => {
   return (
     <section className="sec sec--line">
       <div className="wrap manifesto">
-        <p className="kicker">Story V</p>
+        <p className="kicker">Le serveur</p>
         <p ref={ref} className="manifesto__text">
           {WORDS.map(({ w, accent }, i) => (
             <Word key={i} progress={scrollYProgress} range={[i / WORDS.length, (i + 1) / WORDS.length]} accent={accent}>
